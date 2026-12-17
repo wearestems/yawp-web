@@ -40,6 +40,13 @@
 .how li:first-child { border-top: 1px solid var(--line); }
 .how b { font-family: var(--mono); font-size: 12.5px; font-weight: 500; color: var(--ink); }
 .how span { color: var(--ink-2); }
+/* short rows that read as a table, on a phone too */
+.how.tight li { padding: 7px 0; }
+
+/* a way of doing it, inside a chapter */
+.part h3 { margin: 36px 0 8px; font-size: 16px; font-weight: 500; color: var(--ink); }
+.part .needs { color: var(--ink-2); }
+.part code { white-space: nowrap; }
 
 /* steps in another app */
 .steps { margin: 0 0 14px; padding: 0; list-style: none; counter-reset: s; }
@@ -53,4 +60,5 @@ code { font-family: var(--mono); font-size: 0.92em; color: var(--ink); }
   .part { grid-template-columns: minmax(0, 1fr); }
   .part figure { max-width: 300px; }
   .how li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .how.tight li { grid-template-columns: minmax(0, 8.5em) minmax(0, 1fr); gap: 12px; }
 }
